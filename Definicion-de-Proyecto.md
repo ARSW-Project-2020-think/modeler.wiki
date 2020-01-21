@@ -3,7 +3,11 @@
 ### Necesidad:
 Para muchas personas uno de los mas grandes reos es realizar una correcta administración de sus ingresos, en bastantes ocaciones nos encontramos con el hecho de que se debe probablemente mas de lo que se puede pagar.
 ### Propuesta:
-La app es una propuesta que busca permitirnos administrar de una manera clara los ingresos, cuneta con una planeacion mensual donde el usuario puede añadir gastos fijos como por ejemplo servicios públicos o alimentación, permite tener una gestión completa de los presupuestos, como nos encontramos en una era digital también otra función que nos interesa añadir es la posibilidad de limitar el gasto por apps, la app al momento de querer añadir un nuevo elemento como un crédito o un nuevo presupuesto valida nuestra información suministrada para ver si nos es factible acceder a este, ademas también 
+La app es una propuesta que busca permitirnos administrar de una manera clara los ingresos, cuneta con una planeacion mensual donde el usuario puede añadir gastos fijos como por ejemplo servicios públicos o alimentación, permite tener una gestión completa de los presupuestos, como nos encontramos en una era digital también otra función que nos interesa añadir es la posibilidad de limitar el gasto por apps, la app al momento de querer añadir un nuevo elemento como un crédito o un nuevo presupuesto valida nuestra información suministrada para ver si nos es factible acceder a este, ademas también este dentro de los controles nos notifica tan pronto estemos cerca a alcanzar el tope máximo de nuestro presupuesto.
+
+#### Similares:
+> [Controlar Gastos](https://play.google.com/store/apps/details?id=com.smartexpenditure&hl=es_419)
+
 
 # Tablero Virtual
 

@@ -10,9 +10,15 @@ La app básicamente va permitir administrar el dinero a través del tiempo, esta
 En esta app existen los roles: Administrador, Colaborador, Supervisor
 - Administrador: Es quien efectúa el rol del proveedor de ingresos, las tareas de confirmar la aprobación del cumplimiento de un pago se pueden delegar a un tercero o Colaborador.
 - Colaborador: Es un usuario al cual se le delego la tarea de confirmar una de las actividades registradas por el usuario.
-- Supervisor: Esta app puede permitir que haya una persona que tenga acceso a ver el registro de actividades realizadas por el usuario, esta resulta particularmente útil cuando se requieren informes contables detallados.
+- Supervisor: Esta app puede permitir que haya una persona que tenga acceso a ver el registro de actividades realizadas por el usuario, esta resulta particularmente útil cuando se requieren informes contables detallados, otorgando acceso al contador a dicha información, claro el usuario determina el tiempo en el cual el contador o encargado tiene acceso a dicha información.
 
-La app puede acceder a los registros bancarios siempre que le otorgues permiso a acceder a dicha información,
+La app puede acceder a los registros bancarios siempre que le otorgues permiso a acceder a dicha información, en este caso el tomaría como presupuesto total el dinero presente dentro de tu cuenta de ahorros o corriente, y como egreso los gastos efectuados mediante tarjeta de crédito, la app permite programar pagos de costos fijos, por ejemplo el arriendo, en estas tareas como tienen tiempo de validez en caso que la cuenta de débito no tenga ingresos solicita al administrador permiso para utilizar la tarjeta de crédito para dicho fin, las tareas de costo variable que se pueden realizar mediante la plataforma como otros pagos de servicios generaría notificaciones de confirmación, en caso que exista un error.
+
+Cuando se realiza un pago automático, tan pronto el usuario inicia la plataforma se le genera la confirmación del mismo.
+
+Para los pagos variables si el proveedor de servicios se encuentra dentro de la plataforma el cliente puede comentar su desacuerdo para la corrección o revisión del servicio a pagar, ejemplo me llego mas caro el recibo de luz, mediante la plataforma puedo realizar la queja por el valor del servicio.
+
+La app permite mediante foros compartir lecciones aprendidas sobre la gestión financiera.
 
 
 

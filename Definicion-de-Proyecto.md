@@ -1,12 +1,19 @@
 # Planeador Financiero
 
 ### Necesidad:
-Para muchas personas uno de los mas grandes reos es realizar una correcta administración de sus ingresos, en bastantes ocaciones nos encontramos con el hecho de que se debe probablemente mas de lo que se puede pagar.
-### Propuesta:
-La app es una propuesta que busca permitirnos administrar de una manera clara los ingresos, cuneta con una planeacion mensual donde el usuario puede añadir gastos fijos como por ejemplo servicios públicos o alimentación, permite tener una gestión completa de los presupuestos, como nos encontramos en una era digital también otra función que nos interesa añadir es la posibilidad de limitar el gasto por apps, la app al momento de querer añadir un nuevo elemento como un crédito o un nuevo presupuesto valida nuestra información suministrada para ver si nos es factible acceder a este, ademas también este dentro de los controles nos notifica tan pronto estemos cerca a alcanzar el tope máximo de nuestro presupuesto.
+Uno de los retos que nos enfrentamos a diario es en que vamos a invertir nuestro dinero, muchas veces las personas viven con deudas debido a la falta de gestión en sus ingresos, el dinero se va tan pronto llega y no nos queda mayor remedio que acudir a deudas en entidades financieras, sin pensar realmente en las repercusiones que esto trae a largo plazo, por ejemplo el hecho de diferir un crédito a cierto periodo de tiempo implica que ya no voy a poder gastar lo mismo que antes de dicho crédito.
 
-#### Similares:
-> [Controlar Gastos](https://play.google.com/store/apps/details?id=com.smartexpenditure&hl=es_419)
+### Propuesta:
+
+La app básicamente va permitir administrar el dinero a través del tiempo, esta permite generar tareas compartidas, osea delegar a un tercero dicha tarea como una agenda, la app va a tener la posibilidad tener en cuenta los sobrecargo que implican una tarea.
+
+En esta app existen los roles: Administrador, Colaborador, Supervisor
+- Administrador: Es quien efectúa el rol del proveedor de ingresos, las tareas de confirmar la aprobación del cumplimiento de un pago se pueden delegar a un tercero o Colaborador.
+- Colaborador: Es un usuario al cual se le delego la tarea de confirmar una de las actividades registradas por el usuario.
+- Supervisor: Esta app puede permitir que haya una persona que tenga acceso a ver el registro de actividades realizadas por el usuario, esta resulta particularmente útil cuando se requieren informes contables detallados.
+
+La app puede acceder a los registros bancarios siempre que le otorgues permiso a acceder a dicha información,
+
 
 
 # Tablero Virtual

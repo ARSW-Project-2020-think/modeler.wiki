@@ -13,7 +13,7 @@ La propuesta es una herramienta que nos permita:
 - **Medir la cantidad de materiales y equipos utilizados en las reparaciones.**
 - **Medir el numero de reparaciones por área del aeropuerto.**
 - **Mantener registros visuales de las reparaciones.**
-- **Poder solicitar recursos adicionales en caso de labores mas complejas(Solicitar equipo de apoyo).**
+- **Poder solicitar recursos adicionales en caso de labores mas complejas(Solicitar personal de apoyo).**
 - **Programar periodos para revisiones y mantenimientos.**
 - **Notificar cuando se encuentre disponible un elemento que se encontraba en mantenimiento.**
 - **Mantener un inventario de los materiales disponibles.**

@@ -1,7 +1,9 @@
 # Propuesta 1 - Aplicación de gestión de crédito (Creditar)
 ### Problema:
 Para cualquier usuario, el sector financiero para la solicitud y adquisición de créditos es muy complicado ya que esto implica consultar banco por banco buscando la tasa de interés mas baja, e incluso en ocasiones es necesario ir personalmente a cada banco porque la información es muy confusa o no se encuentra completa. 
+En las empresas los procesos para la gestión de créditos, consultas de cobranzas e información se tiene que realizar de forma manual, esto hace que se sea susceptible a errores humanos, lento y puede tardar mucho tiempo.
 ### Propuesta:
+Una aplicación web, que permita administrar los registros de estas empresas, así como dar estadísticas útiles que sirvan para mejorar la experiencia de los clientes y den un soporte sobre el manejo de todas estas cuentas.
 Proponemos una aplicación que permita a los usuarios encontrar el banco con la menor tasa de interés buscando cumplir todas sus condiciones para los distintos tipos, modalidades de créditos y servicios financieros. También en dado caso de que el usuario no cumpla con los requisitos para adquirir un crédito, puede optar por hacer su necesidad una subasta inversa, es decir pedir el dinero y hacer una subasta en la cual distintos usuarios, entidades u organizaciones la podrán ver y al final ir compitiendo por quien le presta el dinero a la tasa de interés más baja. Todo esto con el fin de beneficiar al usuario y a la persona, entidad u organización que presta el dinero.
 ### Funcionalidades:
 Esta herramienta tendrá las siguientes funcionalidades:
@@ -19,12 +21,3 @@ El problema radica en que no se puede trabajar al tiempo, ya que si se hace, es 
 ### Propuesta;
 Proponemos una herramienta que busca que los desarrolladores de software puedan realizar un desarrollo colaborativo de su modelado, permitiendo trabajar conjuntamente en el mismo proyecto, disminuyendo tiempos, aportando sus propias ideas y controlando mejor los errores. 
 La herramienta contará con un manejo de versiones para hacer una mejor gestión acerca de la manera en que desarrollamos el software, evitándonos los problemas que tiene los softwares offline.
-
-
-# Propuesta 3 – Orientación para visitantes y universitarios de primeros semestres
-### Problema
-Los universitarios de primeros semestres o en general los visitantes cuando se acercan a la universidad, les da pena preguntar por algún salón o punto específico de reunión, y esto les puede causar perdida de tiempo y confusiones.
-### Propuesta
-Proponemos una aplicación que permita realizar diferentes funciones dependiendo del rol que tengas.
-Como estudiante podrás conectar tu carné para visualizar tu horario de una manera más rápida, un mapa que te vaya indicando en que sitio tienes clase y poder realizar un cálculo de tus notas hasta el momento, al mismo tiempo puede darte consejos para mejorar como estudiante y darte estadísticas básicas sobre tu carrera.
-Como visitante sólo tendrás la opción del mapa que te indique el sitio a donde te diriges y realizar un cálculo del tiempo aproximado de llegada dependiendo de tu velocidad.

@@ -5,7 +5,8 @@ El problema radica en que no se puede trabajar al tiempo, ya que, si se hace, es
 ### Propuesta;
 Proponemos una herramienta que busca que los desarrolladores de software y demás personas puedan realizar un desarrollo colaborativo de su modelado, permitiendo trabajar conjuntamente en el mismo proyecto, disminuyendo tiempos, aportando sus propias ideas y controlando mejor los errores. 
 La herramienta contará con un manejo de versiones para hacer una mejor gestión acerca de la manera en que desarrollamos el software, evitándonos los problemas que tiene los softwares offline.
-Funciones:
+
+###Funciones:
 -	Añadir un colaborador para trabajar concurrentemente en el mismo proyecto.
 -	Registrar un cambio para tener un mejor control de quien lo realizo.
 -	Visualizar todos los proyectos de manera agradable para el grupo de trabajo.

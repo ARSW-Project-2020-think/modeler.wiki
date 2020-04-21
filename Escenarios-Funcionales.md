@@ -1,0 +1,81 @@
+# Escenarios Funcionales 
+
+## Usabilidad
+### Primer Escenario:
+- **Source of Stimulus:** El usuario final.
+- **Stimulus:** Número de clicks para añadir un colaborador.
+- **Environment:** Bajo cualquier condición.
+- **Artefact:** Proyectos del usuario.
+- **Response:** Añadir satisfactoriamente a un colaborador.
+- **Response Measure:** En un máximo de 4 clicks. 
+### Segundo Escenario:
+- **Source of Stimulus:** El usuario final.
+- **Stimulus:** Borrar un proyecto.
+- **Environment:** Bajo operaciones normales.
+- **Artefact:** Proyectos del usuario.
+- **Response:** Eliminar satisfactoriamente un proyecto del usuario.
+- **Response Measure:** Mensaje de confirmación al borrar el proyecto.
+
+## Escalabilidad
+### Primer Escenario:
+- **Source of Stimulus:**
+- **Stimulus:** 
+- **Environment:** 
+- **Artefact:**
+- **Response:**
+- **Response Measure:**
+### Segundo Escenario:
+- **Source of Stimulus:**
+- **Stimulus:** 
+- **Environment:** 
+- **Artefact:**
+- **Response:**
+- **Response Measure:**
+
+## Disponibilidad
+### Primer Escenario: 
+- **Source of Stimulus:** El usuario final.
+- **Stimulus:** Querer utilizar el aplicativo.
+- **Environment:** Bajo operaciones normales.
+- **Artefact:** Modeler (Aplicación para deseñar diagramas de clases y de casos de uso)
+- **Response:** Se puede utilizar el aplicativo con normalidad.
+- **Response Measure:** Utilizar el aplicativo en un 99.95% del tiempo.
+### Segundo Escenario:
+- **Source of Stimulus:**
+- **Stimulus:** 
+- **Environment:** 
+- **Artefact:**
+- **Response:**
+- **Response Measure:**
+
+## Rendimiento (Performance)
+### Primer Escenario:
+- **Source of Stimulus:** Usuarios(1-5) en un diagrama.
+- **Stimulus:** Modificar un diagrama de forma concurrente.
+- **Environment:** Bajo operaciones normales.
+- **Artefact:** Servicios en tiempo real del sistema.
+- **Response:** Las modificaciones se efectuan en el sistema.
+- **Response Measure:** Latencia promedio de 3 segundos.
+### Segundo Escenario:
+- **Source of Stimulus:** Usuarios.
+- **Stimulus:** Consultar los modelos de un proyecto.
+- **Environment:** Bajo operaciones normales.
+- **Artefact:** Api modeler.
+- **Response:** Se maneja la peticion y se devuelve la informacion solicitada al usuario.
+- **Response Measure:** Latencia promedio de 1 segundo.
+
+## Seguridad
+### Primer Escenario:
+- **Source of Stimulus:** Usuario del sistema.
+- **Stimulus:** Modificar información de un proyecto ajeno que no se le ha compartido.
+- **Environment:** Bajo operaciones normales.
+- **Artefact:** Datos del sistema (proyectos, modelos, clases).
+- **Response:** Evitar la modificacion de los datos.
+- **Response Measure:** Si la información fue modificada por el usuario o no.
+### Segundo Escenario:
+- **Source of Stimulus:** Un atacante o ciberdelincuente.
+- **Stimulus:** Obtener las contraseñas de los usuarios.
+- **Environment:** Bajo operaciones normales.
+- **Artefact:** Datos sensibles de los usuarios.
+- **Response:** Almacenar las contraseñas en un formato ilegible (formato hash).
+- **Response Measure:** Numero de contraseñas expuestas por el atacante.

@@ -18,19 +18,19 @@
 
 ## Escalabilidad
 ### Primer Escenario:
-- **Source of Stimulus:** Muchas peticiones al servidor.
-- **Stimulus:** Carga solicitada.
+- **Source of Stimulus:** Peticiones de los usuarios.
+- **Stimulus:** Muchas peticiones al servidor.
 - **Environment:** Bajo operaciones normales.
 - **Artefact:** Máquina virtual donde esta alojado el aplicativo.
 - **Response:** Responder satisfactoriamente todas las peticiones.
-- **Response Measure:** Latencia promedio de 4 segundos.
+- **Response Measure:** Tiempo promedio de 30 minutos al añadir un nuevo nodo funcional al balanceador de carga.
 ### Segundo Escenario:
-- **Source of Stimulus:**
-- **Stimulus:** Carga solicitada.
-- **Environment:** 
-- **Artefact:**
-- **Response:**
-- **Response Measure:**
+- **Source of Stimulus:** Solicitud de una nueva funcionalidad.
+- **Stimulus:** Necesidad de tener una nueva funcionalidad.
+- **Environment:** Bajo operaciones normales.
+- **Artefact:** Modeler (Aplicación para deseñar diagramas de clases y de casos de uso).
+- **Response:** Funcionalidad agregada corrrectamente y funcionando.
+- **Response Measure:** Número de usuarios satisfechos con la nueva funcionalidad.
 
 ## Disponibilidad
 ### Primer Escenario: 

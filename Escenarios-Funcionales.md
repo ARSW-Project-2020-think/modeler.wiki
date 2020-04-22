@@ -26,7 +26,7 @@
 - **Response Measure:**
 ### Segundo Escenario:
 - **Source of Stimulus:**
-- **Stimulus:** 
+- **Stimulus:** Carga solicitada.
 - **Environment:** 
 - **Artefact:**
 - **Response:**
@@ -37,16 +37,16 @@
 - **Source of Stimulus:** El usuario final.
 - **Stimulus:** Querer utilizar el aplicativo.
 - **Environment:** Bajo operaciones normales.
-- **Artefact:** Modeler (Aplicación para deseñar diagramas de clases y de casos de uso)
+- **Artefact:** Modeler (Aplicación para deseñar diagramas de clases y de casos de uso).
 - **Response:** Se puede utilizar el aplicativo con normalidad.
 - **Response Measure:** Utilizar el aplicativo en un 99.95% del tiempo.
 ### Segundo Escenario:
-- **Source of Stimulus:**
-- **Stimulus:** 
-- **Environment:** 
-- **Artefact:**
-- **Response:**
-- **Response Measure:**
+- **Source of Stimulus:** El usuario final.
+- **Stimulus:** Trabajar con compañeros en el ese preciso momento.
+- **Environment:** Bajo operaciones normales.
+- **Artefact:** Modeler (Aplicación para deseñar diagramas de clases y de casos de uso)
+- **Response:** Se puede trabajar con compañeros en el aplicativo.
+- **Response Measure:** Utilizar el aplicativo en un 99.9% del tiempo.
 
 ## Rendimiento (Performance)
 ### Primer Escenario:

@@ -1,4 +1,4 @@
-# Escenarios Funcionales 
+# Escenarios No Funcionales 
 
 ## Usabilidad
 ### Primer Escenario:
@@ -18,12 +18,12 @@
 
 ## Escalabilidad
 ### Primer Escenario:
-- **Source of Stimulus:**
-- **Stimulus:** 
-- **Environment:** 
-- **Artefact:**
-- **Response:**
-- **Response Measure:**
+- **Source of Stimulus:** Muchas peticiones al servidor.
+- **Stimulus:** Carga solicitada.
+- **Environment:** Bajo operaciones normales.
+- **Artefact:** Máquina virtual donde esta alojado el aplicativo.
+- **Response:** Responder satisfactoriamente todas las peticiones.
+- **Response Measure:** Latencia promedio de 4 segundos.
 ### Segundo Escenario:
 - **Source of Stimulus:**
 - **Stimulus:** Carga solicitada.
@@ -62,7 +62,7 @@
 - **Environment:** Bajo operaciones normales.
 - **Artefact:** Api modeler.
 - **Response:** Se maneja la peticion y se devuelve la informacion solicitada al usuario.
-- **Response Measure:** Latencia promedio de 1 segundo.
+- **Response Measure:** Latencia promedio de 1 segundos.
 
 ## Seguridad
 ### Primer Escenario:

@@ -41,12 +41,12 @@
 - **Response:** Se puede utilizar el aplicativo con normalidad.
 - **Response Measure:** Utilizar el aplicativo en un 99.95% del tiempo.
 ### Segundo Escenario:
-- **Source of Stimulus:** El usuario final.
-- **Stimulus:** Trabajar con compañeros en el ese preciso momento.
+- **Source of Stimulus:** Soporte.
+- **Stimulus:** Recuperar el sistema en operación funcional.
 - **Environment:** Bajo operaciones normales.
-- **Artefact:** Modeler (Aplicación para deseñar diagramas de clases y de casos de uso)
-- **Response:** Se puede trabajar con compañeros en el aplicativo.
-- **Response Measure:** Utilizar el aplicativo en un 99.9% del tiempo.
+- **Artefact:** Maquina virtual.
+- **Response:** Aplicación en linea y funcionando correctamente.
+- **Response Measure:** Máximo 40 minutos en recuperar el sistema a su estado funcional y en linea.
 
 ## Rendimiento (Performance)
 ### Primer Escenario:

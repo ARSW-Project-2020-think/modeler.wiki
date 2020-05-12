@@ -8,6 +8,7 @@
 - **Artefact:** Proyectos del usuario.
 - **Response:** Añadir satisfactoriamente a un colaborador.
 - **Response Measure:** En un máximo de 4 clicks. 
+- [Demostración Primer Escenario](https://modeler-front-end.herokuapp.com/compromiso.html#6)
 ### Segundo Escenario:
 - **Source of Stimulus:** El usuario final.
 - **Stimulus:** Borrar un proyecto.
@@ -15,6 +16,7 @@
 - **Artefact:** Proyectos del usuario.
 - **Response:** Eliminar satisfactoriamente un proyecto del usuario.
 - **Response Measure:** Mensaje de confirmación al borrar el proyecto.
+- [Demostración Segundo Escenario](https://modeler-front-end.herokuapp.com/compromiso.html#5)
 
 ## Escalabilidad
 ### Primer Escenario:
@@ -46,7 +48,8 @@
 - **Environment:** Bajo operaciones normales.
 - **Artefact:** Maquina virtual.
 - **Response:** Aplicación en linea y funcionando correctamente.
-- **Response Measure:** Máximo 40 minutos en recuperar el sistema a su estado funcional y en linea.
+- **Response Measure:** Máximo 20 minutos en recuperar el sistema a su estado funcional y en linea.
+- [Demostración Segundo Escenario](https://modeler-front-end.herokuapp.com/compromiso.html#3)
 
 ## Rendimiento (Performance)
 ### Primer Escenario:
@@ -56,6 +59,7 @@
 - **Artefact:** Servicios en tiempo real del sistema.
 - **Response:** Las modificaciones se efectuan en el sistema.
 - **Response Measure:** Latencia promedio de 3 segundos.
+- [Demostración Primer Escenario](https://modeler-front-end.herokuapp.com/compromiso.html#4)
 ### Segundo Escenario:
 - **Source of Stimulus:** Usuarios.
 - **Stimulus:** Consultar los modelos de un proyecto.
@@ -72,6 +76,7 @@
 - **Artefact:** Datos del sistema (proyectos, modelos, clases).
 - **Response:** Evitar la modificacion de los datos.
 - **Response Measure:** Si la información fue modificada por el usuario o no.
+- [Demostración Primer Escenario](https://modeler-front-end.herokuapp.com/compromiso.html#1)
 ### Segundo Escenario:
 - **Source of Stimulus:** Un atacante o ciberdelincuente.
 - **Stimulus:** Obtener las contraseñas de los usuarios.
@@ -79,3 +84,4 @@
 - **Artefact:** Datos sensibles de los usuarios.
 - **Response:** Almacenar las contraseñas en un formato ilegible (formato hash).
 - **Response Measure:** Numero de contraseñas expuestas por el atacante.
+- [Demostración Segundo Escenario](https://modeler-front-end.herokuapp.com/compromiso.html#2)

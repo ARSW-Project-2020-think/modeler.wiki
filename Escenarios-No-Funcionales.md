@@ -12,7 +12,7 @@
 ### Segundo Escenario:
 - **Source of Stimulus:** El usuario final.
 - **Stimulus:** Borrar un proyecto.
-- **Environment:** Bajo operaciones normales.
+- **Environment:** Bajo Saturacion de peticiones en el procesador.
 - **Artefact:** Proyectos del usuario.
 - **Response:** Eliminar satisfactoriamente un proyecto del usuario.
 - **Response Measure:** Mensaje de confirmación al borrar el proyecto.

@@ -22,7 +22,7 @@
 ### Primer Escenario:
 - **Source of Stimulus:** Peticiones de los usuarios.
 - **Stimulus:** Muchas peticiones al servidor.
-- **Environment:** Bajo operaciones normales.
+- **Environment:** Bajo condiciones de carga.
 - **Artefact:** Máquina virtual donde esta alojado el aplicativo.
 - **Response:** Responder satisfactoriamente todas las peticiones.
 - **Response Measure:** Tiempo promedio de 30 minutos al añadir un nuevo nodo funcional al balanceador de carga.

@@ -58,7 +58,7 @@
 - **Environment:** Bajo operaciones normales.
 - **Artefact:** Servicios en tiempo real del sistema.
 - **Response:** Las modificaciones se efectuan en el sistema.
-- **Response Measure:** Latencia promedio inferior a 500 ms segundos.
+- **Response Measure:** Latencia promedio inferior a 1 segundos.
 - [Demostración Primer Escenario](https://modeler-front-end.herokuapp.com/compromiso.html#4)
 ### Segundo Escenario:
 - **Source of Stimulus:** Usuarios.

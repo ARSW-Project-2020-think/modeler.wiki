@@ -54,6 +54,9 @@
 - **Response Measure:** Máximo 20 minutos en recuperar el sistema a su estado funcional y en linea.
 - [Demostración Segundo Escenario](https://modeler-front-end.herokuapp.com/compromiso.html#3)
 
+La ventaja que nos ofrece esta alternativa frente a tener un espacio replicado con otro proveedor es que no tenemos que pagar otra suscripción para un servicio que se va a usar solo en caso de fallo, además evitamos tener que estar replicando los cambios que se hagan sobre el proyecto a ambos entornos.Sin embargo como desventaja tenemos que si el fallo de disponibilidad es en todo Azure no tenemos forma devolver a funcionar hasta que la plataforma vuelva a funcionar, esta estrategia nos ayuda a recuperar disponbilidad en caso de que una region deje de funcionar, puesto que podemos re desplegar la aplicación en una región que si tenga disponibilidad
+
+
 ## Rendimiento (Performance)
 ### Primer Escenario:
 - **Source of Stimulus:** Usuarios(1-5) en un diagrama.
@@ -71,7 +74,6 @@
 - **Response:** Se maneja la peticion y se devuelve la informacion solicitada al usuario.
 - **Response Measure:** Latencia promedio de 1 segundos.
 
-La ventaja que nos ofrece esta alternativa es que no requerimos estar pagando un espacio replicado en desuso y en caso de indisponibilidad en alguna región la webapp puede ser transferida a otra, como desventaja encontramos en caso de que Azure falle, nuestra aplicación presentaría indisponibilidad.
 
 ## Seguridad
 ### Primer Escenario:

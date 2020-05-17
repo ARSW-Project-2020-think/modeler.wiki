@@ -26,6 +26,8 @@
 - **Artefact:** Máquina virtual donde esta alojado el aplicativo.
 - **Response:** Responder satisfactoriamente todas las peticiones.
 - **Response Measure:** Tiempo promedio de 30 minutos al añadir un nuevo nodo funcional al balanceador de carga.
+
+
 ### Segundo Escenario:
 - **Source of Stimulus:** Solicitud de una nueva funcionalidad.
 - **Stimulus:** Necesidad de tener una nueva funcionalidad.
@@ -33,6 +35,7 @@
 - **Artefact:** Modeler (Aplicación para deseñar diagramas de clases y de casos de uso).
 - **Response:** Funcionalidad agregada corrrectamente y funcionando.
 - **Response Measure:** Número de usuarios satisfechos con la nueva funcionalidad.
+
 
 ## Disponibilidad
 ### Primer Escenario: 
@@ -67,6 +70,8 @@
 - **Artefact:** Api modeler.
 - **Response:** Se maneja la peticion y se devuelve la informacion solicitada al usuario.
 - **Response Measure:** Latencia promedio de 1 segundos.
+
+La ventaja que nos ofrece esta alternativa es que no requerimos estar pagando un espacio replicado en desuso y en caso de indisponibilidad en alguna región la webapp puede ser transferida a otra, como desventaja encontramos en caso de que Azure falle, nuestra aplicación presentaría indisponibilidad.
 
 ## Seguridad
 ### Primer Escenario:

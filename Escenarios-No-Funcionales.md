@@ -50,7 +50,7 @@ Elementos:
 4) WEB APP web-socket
 
 
-Disponibilidad = 99.9%*(99.95% * 99.95% * 99.95%) = 99.75%
+**Disponibilidad** = 99.9%*(99.95% * 99.95% * 99.95%) = 99.75%
 
 ### Segundo Escenario:
 - **Source of Stimulus:** Soporte.

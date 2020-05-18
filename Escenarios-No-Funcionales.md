@@ -48,6 +48,8 @@ Elementos:
 2) Web App API (99.95%) [WEB APP SLA](https://azure.microsoft.com/es-es/support/legal/sla/app-service/v1_4/)
 3) Web App Front End
 4) WEB APP web-socket
+
+
 Disponibilidad = 99.9%*(99.95% * 99.95% * 99.95%) = 99.75%
 
 ### Segundo Escenario:

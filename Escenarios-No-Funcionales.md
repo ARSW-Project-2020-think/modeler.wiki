@@ -23,18 +23,16 @@
 - **Source of Stimulus:** Peticiones de los usuarios.
 - **Stimulus:** Muchas peticiones al servidor.
 - **Environment:** Bajo condiciones de carga.
-- **Artefact:** Máquina virtual donde esta alojado el aplicativo.
-- **Response:** Responder satisfactoriamente todas las peticiones.
-- **Response Measure:** Tiempo promedio de 30 minutos al añadir un nuevo nodo funcional al balanceador de carga.
-
-
+- **Artefact:** Web App donde esta alojado el aplicativo.
+- **Response:** Responder satisfactoriamente la mayoría de peticiones.
+- **Response Measure:** Responder el 95% de todas las peticiones, con 50 usuarios concurrentes (Api).
 ### Segundo Escenario:
-- **Source of Stimulus:** Solicitud de una nueva funcionalidad.
-- **Stimulus:** Necesidad de tener una nueva funcionalidad.
-- **Environment:** Bajo operaciones normales.
-- **Artefact:** Modeler (Aplicación para deseñar diagramas de clases y de casos de uso).
-- **Response:** Funcionalidad agregada corrrectamente y funcionando.
-- **Response Measure:** Número de usuarios satisfechos con la nueva funcionalidad.
+- **Source of Stimulus:** Peticiones de los usuarios.
+- **Stimulus:** Muchas peticiones al servidor.
+- **Environment:** Bajo condiciones de carga.
+- **Artefact:** Web App donde esta alojado el aplicativo.
+- **Response:** Uso eficiente de los recursos de la aplicación.
+- **Response Measure:** Mantener el uso de CPU por debajo del 80%, con 50 o menos usuarios concurrentes (Api).
 
 
 ## Disponibilidad
@@ -54,7 +52,7 @@
 - **Response Measure:** Máximo 20 minutos en recuperar el sistema a su estado funcional y en linea.
 - [Demostración Segundo Escenario](https://modeler-front-end.herokuapp.com/compromiso.html#3)
 
-La ventaja que nos ofrece esta alternativa frente a tener un espacio replicado con otro proveedor es que no tenemos que pagar otra suscripción para un servicio que se va a usar solo en caso de fallo, además evitamos tener que estar replicando los cambios que se hagan sobre el proyecto a ambos entornos.Sin embargo como desventaja tenemos que si el fallo de disponibilidad es en todo Azure no tenemos forma devolver a funcionar hasta que la plataforma vuelva a funcionar, esta estrategia nos ayuda a recuperar disponbilidad en caso de que una region deje de funcionar, puesto que podemos re desplegar la aplicación en una región que si tenga disponibilidad
+La ventaja que nos ofrece esta alternativa frente a tener un espacio replicado con otro proveedor es que no tenemos que pagar otra suscripción para un servicio que se va a usar solo en caso de fallo, además evitamos tener que estar replicando los cambios que se hagan sobre el proyecto a ambos entornos.Sin embargo como desventaja tenemos que si el fallo de disponibilidad es en todo Azure no tenemos forma devolver a funcionar hasta que la plataforma vuelva a funcionar, esta estrategia nos ayuda a recuperar disponbilidad en caso de que una region deje de funcionar, puesto que podemos re desplegar la aplicación en una región que si tenga disponibilidad.
 
 
 ## Rendimiento (Performance)

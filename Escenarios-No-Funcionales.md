@@ -42,7 +42,13 @@
 - **Environment:** Bajo operaciones normales.
 - **Artefact:** Modeler (Aplicación para deseñar diagramas de clases y de casos de uso).
 - **Response:** Se puede utilizar el aplicativo con normalidad.
-- **Response Measure:** Utilizar el aplicativo en un 99.95% del tiempo.
+- **Response Measure:** Utilizar el aplicativo en un 99.75% del tiempo.
+Elementos:
+1) Maquina Virtual para base de datos (99.9% única instancia) [Maquina Virtual SLA](https://azure.microsoft.com/es-es/support/legal/sla/virtual-machines/v1_9/)
+2) Web App API [WEB APP SLA](https://azure.microsoft.com/es-es/support/legal/sla/app-service/v1_4/)
+3) Web App Front End
+4) WEB APP web-socket
+
 ### Segundo Escenario:
 - **Source of Stimulus:** Soporte.
 - **Stimulus:** Recuperar el sistema en operación funcional.

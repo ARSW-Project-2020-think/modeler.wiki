@@ -45,9 +45,10 @@
 - **Response Measure:** Utilizar el aplicativo en un 99.75% del tiempo.
 Elementos:
 1) Maquina Virtual para base de datos (99.9% única instancia) [Maquina Virtual SLA](https://azure.microsoft.com/es-es/support/legal/sla/virtual-machines/v1_9/)
-2) Web App API [WEB APP SLA](https://azure.microsoft.com/es-es/support/legal/sla/app-service/v1_4/)
+2) Web App API (99.95%) [WEB APP SLA](https://azure.microsoft.com/es-es/support/legal/sla/app-service/v1_4/)
 3) Web App Front End
 4) WEB APP web-socket
+Disponibilidad = 99.9%*(99.95% * 99.95% * 99.95%) = 99.75%
 
 ### Segundo Escenario:
 - **Source of Stimulus:** Soporte.
